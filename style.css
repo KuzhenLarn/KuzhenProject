@@ -93,7 +93,7 @@ hr {
 }
 
 #ico_kuzhen_project {
-    background: url(/img/KuzhenProject.png);
+    background: url(https://kuzhenproject.netlify.app/img/KuzhenProject.png);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
